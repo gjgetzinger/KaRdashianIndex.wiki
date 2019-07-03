@@ -1,4 +1,4 @@
-This is an R extension for calculating a researchers [Kardashian Index](https://en.wikipedia.org/wiki/Kardashian_Index). 
+This is an R extension for calculating a researcher's [Kardashian Index](https://en.wikipedia.org/wiki/Kardashian_Index). 
 
 Installation: 
 ```r
